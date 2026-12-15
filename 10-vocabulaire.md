@@ -31,7 +31,7 @@ Voici quelques balises qui permettent de représenter des formes basiques:
 - les rectangles : `<rect/>`
 - les cercles  et les ellipses : `<circle/>` et `<ellipse/>`
 - les lignes : `<line/>`
-- les polygones : `<polygon/>`
+- les polygones et les lignes brisées : `<polygon/>` et `<polyline/>`
 
 Chacun de ces éléments possède des attributs nécessaires pour le positionnement.
 
@@ -76,6 +76,33 @@ Résultat:
   <circle cx="50" cy="50" r="40"/>
 </svg>
 
+**Les autres formes** :
+
+- `<ellipse>` utilise `cx` et `cy` pour son centre, `rx` pour son rayon horizontal et `ry` pour son rayon vertical.
+- `<line>` relie le point `(x1, y1)` au point `(x2, y2)`. Il faut lui donner un contour pour la voir.
+- `<polygon>` relie les points de l'attribut `points` et ferme la forme en revenant au premier point.
+- `<polyline>` relie aussi les points de `points`, mais ne trace pas automatiquement de segment entre le dernier et le premier.
+
+Exemple :
+
+```html
+<svg width="300" height="100" viewBox="0 0 300 100" fill="none" stroke="blue" stroke-width="3">
+  <ellipse cx="45" cy="50" rx="30" ry="20"/>
+  <line x1="90" y1="75" x2="140" y2="25"/>
+  <polygon points="160,75 185,25 210,75"/>
+  <polyline points="230,75 255,25 280,75"/>
+</svg>
+```
+
+Résultat :
+
+<svg width="300" height="100" viewBox="0 0 300 100" fill="none" stroke="blue" stroke-width="3">
+  <ellipse cx="45" cy="50" rx="30" ry="20"/>
+  <line x1="90" y1="75" x2="140" y2="25"/>
+  <polygon points="160,75 185,25 210,75"/>
+  <polyline points="230,75 255,25 280,75"/>
+</svg>
+
 ### Exercice : dessiner une maison
 
 Dans une page HTML, crée un SVG de 200 × 200 pixels avec un `viewBox` de `0 0 100 100` :
@@ -86,3 +113,45 @@ Dans une page HTML, crée un SVG de 200 × 200 pixels avec un `viewBox` de `0 0 
 4. Donne une couleur de remplissage et un contour aux formes, puis change la taille d'affichage à 300 × 300 pixels sans modifier leurs coordonnées.
 
 **À vérifier :** la porte touche le bas du corps de la maison, la fenêtre reste à l'intérieur et le dessin s'agrandit sans changer de proportions.
+
+Ajoute ensuite un toit triangulaire avec `<polygon>` : ses trois sommets sont `(15, 40)`, `(50, 15)` et `(85, 40)`. Place-le après le corps de la maison dans le code : les éléments dessinés plus tard apparaissent par-dessus les précédents.
+
+### Les chemins : `<path>`
+
+Un chemin permet de dessiner des formes plus libres. Son attribut `d` contient une suite de commandes et de coordonnées :
+
+- `M x y` déplace le point de départ sans tracer de ligne.
+- `L x y` trace une ligne jusqu'au point indiqué.
+- `H x` et `V y` tracent respectivement une ligne horizontale et une ligne verticale.
+- `Q x1 y1 x y` trace une courbe jusqu'à `(x, y)`, guidée par le point de contrôle `(x1, y1)`.
+- `Z` ferme le chemin en traçant un segment vers son point de départ.
+
+Ces commandes en majuscules utilisent des coordonnées absolues. Leurs équivalents en minuscules utilisent des déplacements relatifs au point courant.
+
+Exemple : un chemin fermé pour une enveloppe et un chemin ouvert pour son rabat.
+
+```html
+<svg width="160" height="100" viewBox="0 0 160 100" fill="none" stroke="blue" stroke-width="3">
+  <path d="M 20 25 H 140 V 75 H 20 Z"/>
+  <path d="M 20 25 L 80 60 L 140 25"/>
+</svg>
+```
+
+Résultat :
+
+<svg width="160" height="100" viewBox="0 0 160 100" fill="none" stroke="blue" stroke-width="3">
+  <path d="M 20 25 H 140 V 75 H 20 Z"/>
+  <path d="M 20 25 L 80 60 L 140 25"/>
+</svg>
+
+Le premier chemin revient à son point de départ grâce à `Z` ; le second reste ouvert. `fill="none"` évite de remplir l'intérieur des formes.
+
+### Exercice : tracer un fanion
+
+Dans un SVG avec `viewBox="0 0 100 100"`, utilise un seul `<path>` pour relier les points `(20, 20)`, `(80, 40)` et `(20, 60)`, puis fermer la forme. Donne-lui un remplissage et un contour.
+
+**À vérifier :** le fanion forme un triangle pointant vers la droite et le contour revient à son point de départ.
+
+Ajoute un second chemin ouvert, sans remplissage, qui part de `(20, 60)` et utilise `Q` avec le point de contrôle `(40, 80)` pour arriver à `(20, 90)`.
+
+**À vérifier :** une courbe visible part du bas du fanion et rejoint le point `(20, 90)`.
