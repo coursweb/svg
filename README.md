@@ -21,6 +21,8 @@ Ce cours propose de découvrir comment :
 
 On commence par observer la structure d'un SVG, puis on apprend à placer des formes dans son espace de dessin. On découvre ensuite leurs propriétés visuelles, avant de choisir des outils et des ressources pour créer ses propres illustrations et icônes.
 
+La page [SVG sur le Web](integration.html) présente les méthodes d'intégration et propose un exercice pratique.
+
 ## Un premier exemple
 
 Exemple de SVG venant de [https://iconsvg.xyz/](https://iconsvg.xyz/) :
