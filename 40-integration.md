@@ -126,3 +126,5 @@ Crée une page HTML et un dossier `img` contenant le fichier [etoile.svg](img/et
 4. Applique une couleur au texte et vérifie que l'étoile inline la reprend. Change ensuite cette couleur.
 
 **À vérifier :** l'image externe reste proportionnée et ne déborde pas ; l'icône inline change de couleur avec le texte, tandis que l'étoile du fichier externe conserve sa couleur d'origine.
+
+Pour aller plus loin, consulte les [bonnes pratiques](bonnes-pratiques.html) sur l'accessibilité, l'optimisation et la sécurité.
