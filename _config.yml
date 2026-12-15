@@ -1,0 +1,15 @@
+remote_theme: coursweb/jk-theme
+title: Social Media
+description: Un cours autour des réseaux sociaux.
+lang: fr-FR
+chapters:
+ - title: Cours-web
+   url: https://cours-web.ch/
+ - title: Social Media
+   url: https://cours-web.ch/social-media/
+   
+# Content is split in three columns.   
+footer_col_1: <ul class="contact-list">
+  <li>Eracom, Lausanne</li>
+  <li>2026</li></ul>
+footer_col_2: <ul class="social-media-list"><li><a href="https://github.com/coursweb/social-media">Lien Github</a></li></ul>
