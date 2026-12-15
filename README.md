@@ -23,6 +23,7 @@ On commence par observer la structure d'un SVG, puis on apprend à placer des fo
 
 La page [SVG sur le Web](integration.html) présente les méthodes d'intégration et propose un exercice pratique.
 La page [Bonnes pratiques](bonnes-pratiques.html) aborde l'accessibilité, l'optimisation et la sécurité.
+Les pages [Approfondissement](approfondissement.html) et [Projet final](projet.html) permettent ensuite de mettre ces notions en pratique.
 
 ## Un premier exemple
 
