@@ -6,7 +6,7 @@ permalink: vocabulaire.html
 
 ## Vocabulaire du SVG
 
-Un peu comme le HTML, le format SVG comporte toute une série de "balises". Il en existe plusieurs dizaines ([voir la liste](https://developer.mozilla.org/fr/docs/Web/SVG/Element)).
+Un peu comme le HTML, le format SVG comporte toute une série de "balises". Il en existe plusieurs dizaines ([voir la liste](https://developer.mozilla.org/fr/docs/Web/SVG/Reference/Element)).
 
 ### Coordonnées et `viewBox`
 

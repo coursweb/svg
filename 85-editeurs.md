@@ -1,6 +1,6 @@
 ---
 layout: page
-title: Editeurs SVG
+title: Éditeurs SVG
 permalink: editeurs.html
 ---
 
@@ -15,7 +15,7 @@ Il existe de nombreux éditeurs en ligne:
 
 - [Graphite](https://editor.graphite.art/) / code sur [Github](https://github.com/GraphiteEditor/Graphite)
 - [SVGEdit](https://svgedit.netlify.app/) / code sur [Github](https://github.com/SVG-Edit/svgedit)
-- [PolyPal](https://flukeout.github.io/PolyPal/) "web-based SVG editor for low-poly style illustrations"... / code sur [Github](https://github.com/flukeout/PolyPal)
+- [PolyPal](https://cssdiner.com/PolyPal/) : éditeur d'illustrations polygonales / code sur [Github](https://github.com/flukeout/PolyPal)
 - [Method Draw](https://editor.method.ac/) / code sur [Github](https://github.com/methodofaction/Method-Draw)
 - [SvgPathEditor](https://yqnn.github.io/svg-path-editor/) / code sur [Github](https://github.com/yqnn/svg-path-editor/) 
 

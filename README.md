@@ -19,11 +19,14 @@ Ce cours propose de découvrir comment :
 
 ## Parcours
 
-On commence par observer la structure d'un SVG, puis on apprend à placer des formes dans son espace de dessin. On découvre ensuite leurs propriétés visuelles, avant de choisir des outils et des ressources pour créer ses propres illustrations et icônes.
+1. [Vocabulaire](vocabulaire.html) : coordonnées, formes et chemins.
+2. [Propriétés](proprietes.html) : remplissage, contour, couleurs et transformations.
+3. [SVG sur le Web](integration.html) : intégration dans une page et exercice pratique.
+4. [Bonnes pratiques](bonnes-pratiques.html) : accessibilité, optimisation et sécurité.
+5. [Approfondissement](approfondissement.html) : groupes, dégradés, masques et animations.
+6. [Projet final](projet.html) : créer et intégrer une illustration.
 
-La page [SVG sur le Web](integration.html) présente les méthodes d'intégration et propose un exercice pratique.
-La page [Bonnes pratiques](bonnes-pratiques.html) aborde l'accessibilité, l'optimisation et la sécurité.
-Les pages [Approfondissement](approfondissement.html) et [Projet final](projet.html) permettent ensuite de mettre ces notions en pratique.
+Pour poursuivre : [collections d'icônes](icones.html), [éditeurs SVG](editeurs.html) et [ressources](ressources.html).
 
 ## Un premier exemple
 
